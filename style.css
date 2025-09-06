@@ -1,0 +1,205 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #3494e6, #ec6ead);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilos para el input y botón de añadir */
+.task-input {
+    display: flex;
+    height: 45px;
+    margin-bottom: 20px;
+}
+
+.task-input input {
+    width: 85%;
+    height: 100%;
+    border: 1px solid #ddd;
+    border-radius: 5px 0 0 5px;
+    padding: 0 15px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.task-input input:focus {
+    border-color: #3494e6;
+}
+
+.task-input button {
+    width: 15%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: #3494e6;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    transition: all 0.3s ease;
+}
+
+.task-input button:hover {
+    background: #2980b9;
+}
+
+/* Estilos para los filtros */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.filter {
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.filter:hover {
+    background: #f1f1f1;
+}
+
+.filter.active {
+    background: #3494e6;
+    color: #fff;
+}
+
+/* Estilos para la lista de tareas */
+.task-list {
+    max-height: 250px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.task-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.task-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 25px;
+}
+
+.task-list::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 25px;
+}
+
+.task {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 12px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.task:hover {
+    background: #f1f1f1;
+}
+
+.task.completed {
+    opacity: 0.7;
+}
+
+.task.completed .task-text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-actions {
+    display: flex;
+    align-items: center;
+}
+
+.task-actions button {
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+    color: #555;
+    transition: all 0.3s ease;
+}
+
+.task-actions .delete-btn:hover {
+    color: #e74c3c;
+}
+
+.task-actions .edit-btn:hover {
+    color: #3494e6;
+}
+
+/* Estilos para los botones de eliminar */
+.clear-btn {
+    display: flex;
+    justify-content: space-between;
+}
+
+.clear-btn button {
+    padding: 8px 12px;
+    border: none;
+    outline: none;
+    background: #f1f1f1;
+    color: #555;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.clear-btn button:hover {
+    background: #e74c3c;
+    color: #fff;
+}
+
+/* Estilos responsivos */
+@media screen and (max-width: 400px) {
+    .task-input button {
+        width: 25%;
+    }
+    
+    .task-input input {
+        width: 75%;
+    }
+    
+    .filters {
+        flex-wrap: wrap;
+    }
+    
+    .filter {
+        margin-bottom: 5px;
+    }
+}
